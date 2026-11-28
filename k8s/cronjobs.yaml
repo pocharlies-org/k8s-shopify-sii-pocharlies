@@ -38,7 +38,7 @@ spec:
               secret: { secretName: sii-certificate }
           containers:
             - name: invoicing
-              image: harbor.lan.e-dani.com/homelab/shopify-sii-app:v1.16.24@sha256:fea541bc4d2fde41a8c737c3db40cc4594f6e1a2b32ad13f24fa95ba8b3c2095
+              image: harbor.lan.e-dani.com/homelab/shopify-sii-app:v1.16.25@sha256:7ae3b4647cfaa124037e1700c665c233840d14c423bb6f1f8fc031511c7479ff
               imagePullPolicy: IfNotPresent
               workingDir: /app
               command: ["tsx", "scripts/daily-invoicing.ts"]
@@ -116,7 +116,7 @@ spec:
               secret: { secretName: sii-certificate }
           containers:
             - name: monthly-report
-              image: harbor.lan.e-dani.com/homelab/shopify-sii-app:v1.16.24@sha256:fea541bc4d2fde41a8c737c3db40cc4594f6e1a2b32ad13f24fa95ba8b3c2095
+              image: harbor.lan.e-dani.com/homelab/shopify-sii-app:v1.16.25@sha256:7ae3b4647cfaa124037e1700c665c233840d14c423bb6f1f8fc031511c7479ff
               imagePullPolicy: IfNotPresent
               workingDir: /app
               command: ["tsx", "scripts/monthly-fiscal-report.ts"]
