@@ -24,8 +24,8 @@ labels:
 images:
   - name: shopify-app
     newName: harbor.lan.e-dani.com/homelab/shopify-sii-app
-    newTag: v1.16.26
-    digest: sha256:4cd6c0bf8eae37b54d388759b56a64cbdf6c9ffcd12b49254fe61ea597194b14
+    newTag: v1.16.27
+    digest: sha256:a131ddbbc7b6b4f3c6a0c0980e68a4daaf0a01ecc75fdd4d7a086459319feca6
 
 patches:
   - target: { kind: Deployment, name: app }
